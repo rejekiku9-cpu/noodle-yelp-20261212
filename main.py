@@ -2,7 +2,7 @@
 import os
 
 def main():
-    review = "One star. Fourth boil tonight, 2:04am, because you lost the pot again. I signed up to be dinner, not a witness to your life choices - the seasoning deserved better than tears."
+    review = "One star. Three sessions this week, same 2am slot, and you arrive crying with an unwashed mug. I am forty cents of therapy, not a miracle. Bring the assignment at nine."
     os.makedirs('/output', exist_ok=True)
     with open('/output/entry.txt', 'w', encoding='utf-8') as f:
         f.write(review)
